@@ -1,0 +1,23 @@
+{
+  "name": "narrative-scout",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Real-time narrative-to-token alerts: J7Tracker feed -> Grok scoring -> multi-chain token match -> safety scan -> Telegram / Grok Bot",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env src/index.js",
+    "check": "node --env-file-if-exists=.env src/check.js",
+    "try": "node --env-file-if-exists=.env src/try.js",
+    "report": "node --env-file-if-exists=.env src/report.js",
+    "test": "node --test \"test/*.test.js\""
+  },
+  "dependencies": {
+    "socket.io-client": "^4.8.4"
+  },
+  "devDependencies": {
+    "socket.io": "^4.8.4"
+  }
+}
